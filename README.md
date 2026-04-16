@@ -22,7 +22,7 @@ This repository contains course assignments and a final project for mobile robot
 
 ## How to use
 
-Each folder is a separate ROS package. 
+Each folder is a separate ROS1 package. 
 
 ## Notes
 
